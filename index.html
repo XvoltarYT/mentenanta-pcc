@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Mentenanță PC & Console - Alan Alex</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fontawesome/6.5.1/css/all.min.css">
+ <style>
+ * { box-sizing: border-box; margin: 0; padding: 0; }
+ body { background-color: #060b16; color: #ffffff; font-family: 'Segoe UI', Arial, sansserif; line-height: 1.6; }
+
+ .top-live-banner { background-color: #10b981; color: #ffffff; text-align: center;
+padding: 10px; font-weight: bold; font-size: 14px; letter-spacing: 0.5px; }
+
+ .header-banner { background: linear-gradient(135deg, #0b132b 0%, #1c2541 100%);
+text-align: center; padding: 50px 20px; border-bottom: 3px solid #3a506b; position:
+relative; }
+ .top-btn-call { display: inline-flex; align-items: center; gap: 12px; background: lineargradient(90deg, #ff6a00, #ff8c00); color: #fff; font-size: 20px; font-weight: 800; textdecoration: none; padding: 14px 45px; border-radius: 50px; border: 2px solid #ffaa66;
+box-shadow: 0 0 20px rgba(255, 106, 0, 0.6); margin-bottom: 25px; transition: 0.3s; texttransform: uppercase; }
+ .top-btn-call:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(255, 106, 0,
+0.9); }
+
+ h1 { font-size: 36px; font-weight: 900; letter-spacing: 1.5px; margin-bottom: 12px;
+text-transform: uppercase; color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+ .subtitle { color: #00d2ff; font-size: 16px; font-weight: bold; letter-spacing: 1px; texttransform: uppercase; max-width: 700px; margin: 0 auto; text-shadow: 0 0 8px rgba(0,
+210, 255, 0.4); }
+
+ .container { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
+
+ .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,
+1fr)); gap: 25px; margin: 40px 0; }
+ .service-card { background: #0b132b; border: 1px solid #1c2541; border-radius:
+16px; padding: 25px 20px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+transition: 0.3s; }
+ .service-card:hover { transform: translateY(-5px); border-color: #00d2ff; }
+ .card-icon { font-size: 45px; color: #00d2ff; margin-bottom: 20px; text-shadow: 0 0
+10px rgba(0, 210, 255, 0.5); }
+ .service-card h3 { font-size: 18px; margin-bottom: 12px; text-transform: uppercase;
+letter-spacing: 0.5px; color: #ffffff; }
+ .service-card p { font-size: 14px; color: #94a3b8; margin-bottom: 20px; min-height:
+45px; }
+ .card-price { background: rgba(255, 106, 0, 0.1); color: #ff6a00; font-weight: 800;
+font-size: 20px; padding: 8px 15px; border-radius: 8px; display: inline-block; border: 1px
+solid rgba(255, 106, 0, 0.3); }
+
+ .warning-banner { background: linear-gradient(90deg, #2a080c 0%, #1b0f14 100%);
+border: 2px dashed #ef4444; color: #fca5a5; text-align: center; padding: 20px; fontweight: 800; border-radius: 12px; margin: 40px 0; text-transform: uppercase; font-size:
+16px; letter-spacing: 1px; box-shadow: 0 0 15px rgba(239, 68, 68, 0.2); }
+ .testimonial { text-align: center; font-style: italic; color: #cbd5e1; font-size: 15px;
+margin: 30px 0 40px; background: rgba(255,255,255,0.02); padding: 15px; border-radius:
+8px; }
+
+ .section-title { color: #00d2ff; font-size: 24px; text-transform: uppercase; borderbottom: 2px solid #ff6a00; padding-bottom: 8px; margin: 50px 0 30px; font-weight: 900;
+letter-spacing: 1px; }
+
+ .detail-block { display: flex; flex-direction: column; gap: 8px; background: #0b132b;
+border: 1px solid #1c2541; border-radius: 12px; padding: 25px; margin-bottom: 20px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+ .detail-block h4 { color: #ffffff; font-size: 19px; font-weight: 700; display: flex; alignitems: center; gap: 10px; }
+ .detail-block h4 i { color: #ff6a00; }
+ .detail-block p { color: #94a3b8; font-size: 15px; margin-bottom: 5px; }
+ .detail-block ul { padding-left: 25px; color: #ff6a00; }
+ .detail-block ul li { color: #cbd5e1; margin-bottom: 6px; font-size: 15px; }
+
+ .policy-box { background: rgba(239, 68, 68, 0.03); border: 1px solid #ef4444; borderleft: 6px solid #ef4444; padding: 25px; border-radius: 12px; margin-bottom: 40px; boxshadow: 0 4px 10px rgba(0,0,0,0.2); }
+ .policy-box h4 { color: #ef4444; text-transform: uppercase; font-size: 20px; marginbottom: 10px; font-weight: 800; }
+ .policy-box p { color: #fca5a5; font-size: 16px; font-weight: 600; }
+
+ .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+ @media(max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+
+ .contact-form { display: flex; flex-direction: column; gap: 15px; background:
+#0b132b; padding: 25px; border-radius: 16px; border: 1px solid #1c2541; }
+ .input-box { background: #060b16; border: 1px solid #1c2541; padding: 14px; color:
+#fff; border-radius: 8px; font-size: 15px; transition: 0.3s; }
+ .input-box:focus { border-color: #00d2ff; outline: none; box-shadow: 0 0 10px rgba(0,
+210, 255, 0.2); }
+ .submit-btn { background: linear-gradient(90deg, #ff6a00, #ff8c00); color: #fff; textalign: center; font-weight: bold; padding: 15px; border-radius: 8px; border: none; cursor:
+pointer; text-transform: uppercase; font-size: 16px; letter-spacing: 0.5px; box-shadow: 0
+4px 15px rgba(255, 106, 0, 0.3); }
+
+ .map-side { background: #0b132b; border: 1px solid #1c2541; border-radius: 16px;
+padding: 30px; display: flex; flex-direction: column; justify-content: center; gap: 20px;
+text-align: center; }
+ .map-icon-box { font-size: 50px; color: #ef4444; text-shadow: 0 0 10px rgba(239, 68,
+68, 0.3); }
+ .map-info h3 { font-size: 22px; color: #ffffff; margin-bottom: 10px; text-transform:
+uppercase; }
+ .map-info p { font-size: 16px; color: #94a3b8; line-height: 1.8; }
+ .map-info strong { color: #00d2ff; }
+
+ .footer { border-top: 1px solid #1c2541; margin-top: 70px; padding: 40px 0; display:
+grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; font-size:
+13px; color: #64748b; }
+ .footer-col h5 { color: #94a3b8; margin-bottom: 12px; text-transform: uppercase;
+font-size: 14px; letter-spacing: 0.5px; }
+ </style>
+</head>
+<body>
+ <div class="top-live-banner">
+ <i class="fas fa-check-circle"></i> Site-ul este complet Live și Securizat. Butoanele
+de apel sunt active!
+ </div>
+ <div class="header-banner">
+ <a href="tel:0745450524" class="top-btn-call">
+ <i class="fas fa-phone-alt"></i> SUNĂ ACUM: 0745 450 524
+ </a>
+ <h1>MENTENANȚĂ PC & CONSOLE</h1>
+ <div class="subtitle">COMUNITATEA TA PENTRU SUPORT, SFATURI ȘI
+PERFORMANȚĂ SIMPLU ȘI RAPID!</div>
+ </div>
+ <div class="container">
+
+ <div class="services-grid">
+ <div class="service-card">
+ <i class="fas fa-broom card-icon"></i>
+ <h3>Curățare Hardware</h3>
+ <p>Curățare profesională completă de praf pentru PC, PS4, PS5, Xbox.</p>
+ <div class="card-price">50 LEI</div>
+ </div>
+ <div class="service-card">
+ <i class="fas fa-thermometer-half card-icon"></i>
+ <h3>Schimbare Pastă</h3>
+ <p>Pastă termoconductoare de calitate superioară pentru temperaturi
+optime.</p>
+ <div class="card-price">40 LEI</div>
+ </div>
+ <div class="service-card">
+ <i class="fab fa-windows card-icon"></i>
+ <h3>Instalare OS</h3>
+ <p>Windows 11, 10, 8.1, 7, XP + LINUX (Ubuntu, Zorin OS) și Android.</p>
+ <div class="card-price">60 LEI</div>
+ </div>
+ <div class="service-card">
+ <i class="fas fa-tools card-icon"></i>
+ <h3>Schimbare Piese</h3>
+ <p>Upgrade-uri rapide și înlocuiri profesionale în funcție de piese și timp.</p>
+ <div class="card-price">70 - 200 LEI</div>
+ </div>
+ </div>
+ <div class="warning-banner">
+ TOATE PIESELE SE PUN NOI, NU FAC REPARAȚII LA COMPONENTE VECHI /
+DEFECTE !!!
+ </div>
+ <div class="testimonial">
+ "Foarte mulțumit de rapiditate și preț. Alan Alex este un profesionist." – Client
+satisfăcut.
+ </div>
+
+ <div style="text-align: center; margin: 40px 0;">
+ <a href="tel:0745450524" class="top-btn-call">
+ <i class="fas fa-phone-alt"></i> SUNĂ ACUM: 0745 450 524
+ </a>
+ </div>
+ <div class="section-title">Detalii Servicii</div>
+
+ <div class="detail-block">
+ <h4><i class="fas fa-laptop-house"></i> Hardware Cleaning & Maintenance</h4>
+ <p>Curățare completă de praf, înlocuire ventilatoare uzate (dacă este cazul) și
+teste de stres termic pe platformele:</p>
+ <ul>
+ <li>PC Desktop / Unități Gaming</li>
+ <li>PlayStation 4 / PS4 Pro</li>
+ <li>PlayStation 5 (Digital & Disc Edition)</li>
+ <li>Xbox Series X / Series S / Xbox One</li>
+ </ul>
+ </div>
+ <div class="detail-block">
+ <h4><i class="fas fa-fire-extinguisher"></i> Thermal Paste Change</h4>
+ <p>Înlăturarea completă a pastei vechi arse/uscate și aplicarea unui strat
+profesional uniform pentru un transfer termic ideal și performanțe maxime fără
+supraîncălzire.</p>
+ </div>
+ <div class="detail-block">
+ <h4><i class="fas fa-compact-disc"></i> Sisteme de Operare & Software</h4>
+ <p>Instalare completă "curată" (Clean Install) cu toate driverele necesare
+configurate optim pentru: Windows 11, Windows 10, 8.1, 7, Vista, XP sau sisteme
+securizate Linux (Ubuntu, Zorin OS) și Android.</p>
+ </div>
+ <div class="section-title">Politică Reparații</div>
+ <div class="policy-box">
+ <h4>Toate piesele se pun noi, nu fac reparații pe piese vechi!</h4>
+ <p>Calitatea serviciului este garantată prin folosirea exclusivă de piese noi și
+consumabile sigilate.</p>
+ </div>
+ <div class="section-title">Contact & Locație</div>
+ <div class="contact-grid">
+ <div class="contact-form">
+ <input type="text" class="input-box" placeholder="Numele tău">
+ <input type="email" class="input-box" placeholder="Adresa de email">
+ <textarea class="input-box" rows="4" placeholder="Descrie problema sau
+dispozitivul tau..."></textarea>
+ <button class="submit-btn">Trimite Mesaj</button>
+ </div>
+
+ <div class="map-side">
+ <div class="map-icon-box"><i class="fas fa-map-marker-alt"></i></div>
+ <div class="map-info">
+ <h3>Locație Servicii</h3>
+ <p>Locație stabilă în: <br><strong>Poiana Mărului / Curtici, Arad,
+România</strong></p>
+ <p style="margin-top: 15px;"><i class="fab fa-messenger"
+style="color:#0084ff;"></i> Pentru orice problemă sau detalii suplimentare, scrieți direct
+pe <strong>Messenger sau WhatsApp</strong> în privat! </p>
+ </div>
+ </div>
+ </div>
+ <div class="footer">
+ <div class="footer-col">
+ <h5>Termeni și Condiții</h5>
+ <p>Mentenanță hardware completă, optimizări termice și instalări sisteme
+software autorizate. Piese 100% noi.</p>
+ </div>
+ <div class="footer-col" style="text-align: center;">
+ <h5>Info Specialist</h5>
+ <p>Nume: Alan Alex<br>Console & PC Profesional Suport</p>
+ </div>
+ <div class="footer-col" style="text-align: right;">
+ <h5>Disponibilitate</h5>
+ <p>Suport tehnic asigurat rapid.<br>Contactați direct telefonic.</p>
+ </div>
+ </div>
+ </div>
+</body>
+</html>
